@@ -1,3 +1,8 @@
+title: 'mybelgium.github.io'
+description: "A jekyll theme inspired by linux consoles for hackers, developers and script kiddies."
+baseurl: "/mybelgium.github.io"
+url: "https://mybelgium.github.io"
+
 header_pages:
   - index.md
   - about.md
