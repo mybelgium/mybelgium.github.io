@@ -1,7 +1,7 @@
 ---
-title: Belgium Travel Tips
+title: Home
 layout: home
 permalink: Home
 ---
 
-# Welcome Belgium
+# Belgium Travel Tips
