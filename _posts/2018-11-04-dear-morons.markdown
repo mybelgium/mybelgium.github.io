@@ -1,14 +1,16 @@
 ---
 layout: post
-title:  "See you..."
-City:   Brussel
+title:  "Dear morons..."
+date:   2018-11-04 12:32:45 +0100
 categories:
 ---
 
-# Belgium - Antwerp
+# Dear morons...
+
+## Belgium - Antwerp
 
 
-# Must-do experiences in Brussels
+## Must-do experiences in Brussels
 
 
 ## Hotels
