@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Brussels..."
+title:  "Brussels"
 date:   
 categories: Brussels
 ---
