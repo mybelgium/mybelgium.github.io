@@ -1,5 +1,5 @@
 ---
-title: /
+title: Welcome Belgium
 layout: home
 permalink: /
 ---
