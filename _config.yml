@@ -3,6 +3,7 @@ header_pages:
   - about.md
   - contact.md
 
+title : "Welcome Belgium"
 style: hacker
 
 # Build settings
