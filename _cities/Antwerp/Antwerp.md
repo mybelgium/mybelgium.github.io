@@ -1,12 +1,11 @@
 ---
 layout: post
 title:  "Antwerp"
-date:   2025-07-31
 categories: Antwerp
 ---
 
 <p align="center">
-  <img width="50%" src="antwerp01.jpg" />
+  <img width="50%" src="{{ '/assets/antwerp/antwerp01.jpg' | relative_url }}" alt="Grote Markt, Antwerp" />
 </p>
 
 # [Belgium](https://en.wikipedia.org/wiki/Belgium) - [Antwerp](https://maps.app.goo.gl/HhLmNZyScek5PArD6)

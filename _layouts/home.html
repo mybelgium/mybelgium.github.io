@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{%- comment -%}
+  Overrides the theme's home layout: shows the map of Belgium and lists the city
+  pages in `_cities/` alphabetically, without dates.
+{%- endcomment -%}
+
+{{ content }}
+
+{% include belgium-map.html %}
+
+{%- assign cities = site.cities | sort: "title" -%}
+{%- if cities.size > 0 -%}
+  <ul>
+    {%- for city in cities -%}
+    <li><a href="{{ city.url | relative_url }}">{{ city.title | escape }}</a></li>
+    {%- endfor -%}
+  </ul>
+{%- endif -%}

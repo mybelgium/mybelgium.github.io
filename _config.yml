@@ -13,3 +13,17 @@ style: hacker
 # Build settings
 markdown: kramdown
 remote_theme: b2a3e8/jekyll-theme-console
+
+
+# Files not published on the site
+exclude:
+  - CHANGELOG.md
+  - tools/
+
+# City pages: `_cities/<Province>/<City>.md`, published at /<Province>/<City>.html.
+# Folder names have no spaces (WestFlanders) because they appear in the URL.
+# A collection is used because files in `_posts/` must have a date in their name.
+collections:
+  cities:
+    output: true
+    permalink: /:path:output_ext

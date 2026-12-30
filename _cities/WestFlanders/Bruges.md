@@ -1,7 +1,6 @@
 ---
 layout: post
 title:  "Bruges"
-date:   2025-08-31
 categories: Bruges
 ---
 

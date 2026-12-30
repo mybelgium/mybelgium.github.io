@@ -1,15 +1,12 @@
 ---
 layout: post
-title:  "Brussels"
-date:   2025-08-31
-categories: Brussels
+title:  "Ghent"
+categories: Ghent
 ---
 
-# Brussels
+# Belgium - Ghent
 
-
-# Must-do experiences in Brussels
-
+# Must-do experiences in Ghent
 
 ## Hotels
 
@@ -28,4 +25,3 @@ categories: Brussels
 ## Parks
 
 ## Several
-
