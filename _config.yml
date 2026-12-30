@@ -13,3 +13,17 @@ style: hacker
 # Build settings
 markdown: kramdown
 remote_theme: b2a3e8/jekyll-theme-console
+
+
+# Files not published on the site
+exclude:
+  - CHANGELOG.md
+
+# Post URLs: /<City>/<City>.html, where <City> comes from the post's file name.
+# (:categories is not used because Jekyll lowercases it.)
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      permalink: /:title/:title.html
