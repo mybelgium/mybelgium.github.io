@@ -3,14 +3,14 @@ layout: default
 ---
 {%- comment -%}
   Overrides the theme's home layout: shows the map of Belgium and lists the city
-  pages in `_cities/` alphabetically, without dates.
+  pages in `_province/` alphabetically, without dates.
 {%- endcomment -%}
 
 {{ content }}
 
 {% include belgium-map.html %}
 
-{%- assign cities = site.cities | sort: "title" -%}
+{%- assign cities = site.province | sort: "title" -%}
 {%- if cities.size > 0 -%}
   <ul>
     {%- for city in cities -%}

@@ -20,10 +20,10 @@ exclude:
   - CHANGELOG.md
   - tools/
 
-# City pages: `_cities/<Province>/<City>.md`, published at /<Province>/<City>.html.
+# City pages: `_province/<Province>/<City>.md`, published at /<Province>/<City>.html.
 # Folder names have no spaces (WestFlanders) because they appear in the URL.
 # A collection is used because files in `_posts/` must have a date in their name.
 collections:
-  cities:
+  province:
     output: true
     permalink: /:path:output_ext

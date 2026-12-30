@@ -21,26 +21,26 @@
   <text class="province-name on-yellow" x="602.2" y="488.3">Namur</text>
   <text class="province-name on-orange" x="856.6" y="416.4">Liège</text>
   <text class="province-name on-red" x="767.6" y="616.3">Luxembourg</text>
-  {%- assign city = site.cities | where: "title", "Bruges" | first %}
+  {%- assign city = site.province | where: "title", "Bruges" | first %}
   {% if city %}<a class="city on-yellow" href="{{ city.url | relative_url }}"><circle cx="188.8" cy="124.7" r="5"/><text x="178.8" y="136.7" text-anchor="end">Bruges</text></a>{% else %}<g class="city on-yellow"><circle cx="188.8" cy="124.7" r="5"/><text x="178.8" y="136.7" text-anchor="end">Bruges</text></g>{% endif %}
-  {%- assign city = site.cities | where: "title", "Ghent" | first %}
+  {%- assign city = site.province | where: "title", "Ghent" | first %}
   {% if city %}<a class="city on-red" href="{{ city.url | relative_url }}"><circle cx="314.1" cy="186.7" r="5"/><text x="324.1" y="191.7" text-anchor="start">Ghent</text></a>{% else %}<g class="city on-red"><circle cx="314.1" cy="186.7" r="5"/><text x="324.1" y="191.7" text-anchor="start">Ghent</text></g>{% endif %}
-  {%- assign city = site.cities | where: "title", "Antwerp" | first %}
+  {%- assign city = site.province | where: "title", "Antwerp" | first %}
   {% if city %}<a class="city on-orange" href="{{ city.url | relative_url }}"><circle cx="488.4" cy="120.7" r="5"/><text x="498.4" y="125.7" text-anchor="start">Antwerp</text></a>{% else %}<g class="city on-orange"><circle cx="488.4" cy="120.7" r="5"/><text x="498.4" y="125.7" text-anchor="start">Antwerp</text></g>{% endif %}
-  {%- assign city = site.cities | where: "title", "Brussels" | first %}
+  {%- assign city = site.province | where: "title", "Brussels" | first %}
   {% if city %}<a class="city on-orange" href="{{ city.url | relative_url }}"><circle cx="475.5" cy="268.3" r="5"/><text x="481.5" y="250.3" text-anchor="start">Brussels</text></a>{% else %}<g class="city on-orange"><circle cx="475.5" cy="268.3" r="5"/><text x="481.5" y="250.3" text-anchor="start">Brussels</text></g>{% endif %}
-  {%- assign city = site.cities | where: "title", "Leuven" | first %}
+  {%- assign city = site.province | where: "title", "Leuven" | first %}
   {% if city %}<a class="city on-yellow" href="{{ city.url | relative_url }}"><circle cx="564.2" cy="256.5" r="5"/><text x="574.2" y="270.5" text-anchor="start">Leuven</text></a>{% else %}<g class="city on-yellow"><circle cx="564.2" cy="256.5" r="5"/><text x="574.2" y="270.5" text-anchor="start">Leuven</text></g>{% endif %}
-  {%- assign city = site.cities | where: "title", "Hasselt" | first %}
+  {%- assign city = site.province | where: "title", "Hasselt" | first %}
   {% if city %}<a class="city on-red" href="{{ city.url | relative_url }}"><circle cx="726.3" cy="236.1" r="5"/><text x="736.3" y="241.1" text-anchor="start">Hasselt</text></a>{% else %}<g class="city on-red"><circle cx="726.3" cy="236.1" r="5"/><text x="736.3" y="241.1" text-anchor="start">Hasselt</text></g>{% endif %}
-  {%- assign city = site.cities | where: "title", "Wavre" | first %}
+  {%- assign city = site.province | where: "title", "Wavre" | first %}
   {% if city %}<a class="city on-red" href="{{ city.url | relative_url }}"><circle cx="541.6" cy="321.6" r="5"/><text x="551.6" y="326.6" text-anchor="start">Wavre</text></a>{% else %}<g class="city on-red"><circle cx="541.6" cy="321.6" r="5"/><text x="551.6" y="326.6" text-anchor="start">Wavre</text></g>{% endif %}
-  {%- assign city = site.cities | where: "title", "Liège" | first %}
+  {%- assign city = site.province | where: "title", "Liège" | first %}
   {% if city %}<a class="city on-orange" href="{{ city.url | relative_url }}"><circle cx="787.8" cy="355.3" r="5"/><text x="797.8" y="360.3" text-anchor="start">Liège</text></a>{% else %}<g class="city on-orange"><circle cx="787.8" cy="355.3" r="5"/><text x="797.8" y="360.3" text-anchor="start">Liège</text></g>{% endif %}
-  {%- assign city = site.cities | where: "title", "Namur" | first %}
+  {%- assign city = site.province | where: "title", "Namur" | first %}
   {% if city %}<a class="city on-yellow" href="{{ city.url | relative_url }}"><circle cx="606.7" cy="421.4" r="5"/><text x="616.7" y="426.4" text-anchor="start">Namur</text></a>{% else %}<g class="city on-yellow"><circle cx="606.7" cy="421.4" r="5"/><text x="616.7" y="426.4" text-anchor="start">Namur</text></g>{% endif %}
-  {%- assign city = site.cities | where: "title", "Mons" | first %}
+  {%- assign city = site.province | where: "title", "Mons" | first %}
   {% if city %}<a class="city on-orange" href="{{ city.url | relative_url }}"><circle cx="373.6" cy="426.7" r="5"/><text x="383.6" y="431.7" text-anchor="start">Mons</text></a>{% else %}<g class="city on-orange"><circle cx="373.6" cy="426.7" r="5"/><text x="383.6" y="431.7" text-anchor="start">Mons</text></g>{% endif %}
-  {%- assign city = site.cities | where: "title", "Arlon" | first %}
+  {%- assign city = site.province | where: "title", "Arlon" | first %}
   {% if city %}<a class="city on-red" href="{{ city.url | relative_url }}"><circle cx="848.1" cy="734.9" r="5"/><text x="838.1" y="739.9" text-anchor="end">Arlon</text></a>{% else %}<g class="city on-red"><circle cx="848.1" cy="734.9" r="5"/><text x="838.1" y="739.9" text-anchor="end">Arlon</text></g>{% endif %}
 </svg>
